@@ -1,5 +1,7 @@
 # nsh-system-controls
 
+[![crates.io](https://img.shields.io/crates/v/nsh-system-controls.svg)](https://crates.io/crates/nsh-system-controls)
+
 The system's own segmented control, switch and date and time picker for [Native Shell (NSH)](https://github.com/longbridge/nsh) apps, as an [nshm](https://longbridge.github.io/nsh/docs/nshm).
 
 Each control is the platform's own: UIKit's on iOS, the framework's on Android, with the system's look, motion, haptics and screen reader support. Your app keeps the value and sets it again from `onChange`. You place the control with `class` and `style`; where they leave its size open, it takes the system's.
